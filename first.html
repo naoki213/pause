@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>初めての方へ｜pause</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.flow{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.flow li{background:var(--card);border-radius:20px;padding:24px 20px;counter-increment:s}
+.flow li::before{content:"STEP " counter(s);display:block;font-size:12px;letter-spacing:.12em;color:var(--acc);margin-bottom:8px}
+.flow b{display:block;font-family:"Zen Kaku Gothic New";font-size:18px;margin-bottom:6px}
+.flow span{font-size:15px;color:var(--sub)}
+.flow em{display:block;font-style:normal;font-size:13px;margin-top:8px;color:var(--ink)}
+.bring{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bring span{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px;font-size:15px}
+.faq{max-width:820px;margin-top:24px}
+.faq details{background:var(--card);border-radius:16px;margin-bottom:12px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;font-weight:500;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--acc)}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0;padding:0 22px 20px;color:var(--sub)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.flow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header id="hd"></header>
+<section class="ph">
+  <div class="wrap">
+    <div><span class="en">FOR BEGINNERS</span><h1>初めての方へ</h1><p>運動がひさしぶりの方も、どうぞ安心してお越しください。</p></div>
+    <img src="https://images.unsplash.com/photo-1754257319787-4c19f30f2a16?w=1100&q=70&auto=format&fit=crop" alt="スタジオでストレッチをする女性">
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>無料体験の流れ</h2>
+    <p class="lead">所要時間はおよそ60分です。無理な勧誘は一切いたしません。</p>
+    <ol class="flow">
+      <li><b>ご予約</b><span>体験予約フォームから、ご希望の日時をお選びください。</span><em>前日までのご予約がおすすめ</em></li>
+      <li><b>カウンセリング</b><span>目標や体調、運動の経験をうかがいます。</span><em>約15分</em></li>
+      <li><b>体験トレーニング</b><span>トレーナーとマンツーマンで、からだを動かしてみましょう。</span><em>約30分</em></li>
+      <li><b>カフェでひと息</b><span>ドリンクを飲みながら、プランのご案内をします。</span><em>約15分</em></li>
+    </ol>
+    <h3 style="margin-top:40px;font-size:20px">持ちもの</h3>
+    <div class="bring"><span>お飲みもの（カフェでも購入可）</span><span>ウェア・シューズは無料レンタルあり</span><span>メイク直し用品はパウダールームに完備</span></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap">
+    <span class="en">FAQ</span>
+    <h2>よくあるご質問</h2>
+    <div class="faq">
+      <details><summary>運動がまったく初めてでも大丈夫ですか？</summary><p>はい、大丈夫です。会員さまの多くが運動初心者の方です。体力に合わせて、無理のない内容から始めます。</p></details>
+      <details><summary>男性は利用できますか？</summary><p>ジムは女性専用です。カフェは女性とお子さま連れの方にご利用いただけます。</p></details>
+      <details><summary>体験のあと、入会しないといけませんか？</summary><p>いいえ、その場でのご入会は必要ありません。ゆっくりご検討ください。</p></details>
+      <details><summary>予約の変更やキャンセルはできますか？</summary><p>前日の20時までは予約アプリから無料で変更・キャンセルできます。</p></details>
+      <details><summary>駐車場はありますか？</summary><p>提携のコインパーキングがあり、2時間まで無料になります。</p></details>
+    </div>
+    <p class="note">※内容はサンプルです。公開後は管理画面からよくある質問を追加・編集できます。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap"><div class="cta"><div><h2>まずは、気軽に体験から。</h2><p>カウンセリング・体験トレーニング・ドリンク付き（無料）</p></div><a class="btn" href="contact.html" style="background:#fff;color:var(--ink)">無料体験を予約する</a></div></div>
+</section>
+<footer id="ft"></footer>
+<script src="common.js"></script>
+</body>
+</html>
