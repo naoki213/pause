@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>体験予約・お問い合わせ｜pause</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.tabs{display:flex;gap:8px;margin-top:22px}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.form{max-width:680px;display:grid;gap:18px;margin-top:22px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:500;font-size:15px;margin-bottom:6px}
+.req{color:#c2410c;font-size:12px;margin-left:6px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+textarea{min-height:120px;resize:vertical}
+.err{color:#c2410c;font-size:13px;margin:4px 0 0;min-height:1em}
+.only{display:none}.only.on{display:block}
+.done{display:none;max-width:680px;margin-top:22px;padding:24px 28px;border-radius:20px;background:var(--soft)}
+.done.show{display:block}
+.side{background:var(--soft);border-radius:20px;padding:24px}
+.map{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--card);margin-top:16px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header id="hd"></header>
+<section class="ph">
+  <div class="wrap">
+    <div><span class="en">CONTACT</span><h1>体験予約・お問い合わせ</h1><p>無料体験のご予約、施設やカフェについてのご質問はこちらから。</p></div>
+    <img src="https://images.unsplash.com/photo-1575159249868-df58bf5e09ec?w=1100&q=70&auto=format&fit=crop" alt="ストローのささったスムージー">
+  </div>
+</section>
+<section class="band">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <div class="tabs" role="tablist" aria-label="ご用件" id="tabs">
+        <button type="button" role="tab" aria-selected="true" data-k="trial">無料体験の予約</button>
+        <button type="button" role="tab" aria-selected="false" data-k="ask">お問い合わせ</button>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="row">
+          <div><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" autocomplete="name"><p class="err" id="e-name"></p></div>
+          <div><label for="f-mail">メールアドレス<span class="req">必須</span></label><input id="f-mail" type="email" autocomplete="email"><p class="err" id="e-mail"></p></div>
+        </div>
+        <div class="only on" data-for="trial">
+          <div class="row">
+            <div><label for="f-date">ご希望日</label><input id="f-date" type="date"></div>
+            <div><label for="f-time">ご希望の時間帯</label><select id="f-time"><option>午前（9:00〜12:00）</option><option>午後（12:00〜17:00）</option><option>夜（17:00〜20:00）</option></select></div>
+          </div>
+          <div style="margin-top:18px"><label for="f-goal">気になること</label><select id="f-goal"><option>ダイエット</option><option>姿勢・肩こり改善</option><option>体力づくり</option><option>産後のからだづくり</option><option>まだ決まっていない</option></select></div>
+        </div>
+        <div><label for="f-msg">ご質問・ご要望</label><textarea id="f-msg" placeholder="体調のことや不安なことなど、お気軽にご記入ください"></textarea></div>
+        <div><button class="btn" type="submit" id="send">体験を予約する</button></div>
+      </form>
+      <div class="done" id="done" role="status" aria-live="polite"><h3 style="font-size:22px">送信ありがとうございます</h3><p id="done-text"></p><p class="note">※デモサイトのため、実際には送信されません。</p></div>
+    </div>
+    <aside class="side">
+      <h3 style="font-size:20px">アクセス</h3>
+      <dl class="info"><dt>住所</dt><dd>〒000-0000 ○○市○○町1-2-3 2F</dd><dt>最寄り駅</dt><dd>○○駅 東口から徒歩4分</dd><dt>電話</dt><dd>000-000-0000</dd><dt>営業時間</dt><dd>ジム 9:00–21:00／カフェ 10:00–19:00</dd><dt>定休日</dt><dd>水曜日</dd></dl>
+      <div class="map" role="img" aria-label="○○駅東口からの簡単な地図">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#fff"/>
+          <g stroke="#f3e2de" stroke-width="18" fill="none"><path d="M0 90H400"/><path d="M0 220H400"/><path d="M130 0V300"/><path d="M290 0V300"/></g>
+          <rect x="60" y="128" width="130" height="44" rx="22" fill="#3a2430"/>
+          <text x="125" y="156" text-anchor="middle" font-size="15" fill="#fff" font-family="sans-serif">○○駅 東口</text>
+          <path d="M150 172 C175 205 235 215 278 214" stroke="#d9807a" stroke-width="4" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <circle cx="300" cy="232" r="18" fill="#d9807a"/>
+          <text x="300" y="276" text-anchor="middle" font-size="15" fill="#3a2430" font-family="sans-serif">pause</text>
+          <text x="196" y="246" font-size="13" fill="#7a6470" font-family="sans-serif">徒歩4分</text>
+        </svg>
+      </div>
+      <p class="note">※住所・電話番号はサンプルです。公開時はGoogleマップを埋め込みます。</p>
+    </aside>
+  </div>
+</section>
+<footer id="ft"></footer>
+<script src="common.js"></script>
+<script>
+{
+let mode='trial';const tabs=document.getElementById('tabs'),send=document.getElementById('send');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.k;
+tabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));
+document.querySelectorAll('.only').forEach(x=>x.classList.toggle('on',x.dataset.for===mode));
+send.textContent=mode==='trial'?'体験を予約する':'送信する';});
+const d=new Date(),p=n=>String(n).padStart(2,'0');document.getElementById('f-date').min=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+const f=document.getElementById('form');
+f.addEventListener('submit',e=>{e.preventDefault();
+const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-mail').value.trim();
+const en=document.getElementById('e-name'),em=document.getElementById('e-mail');
+en.textContent=n?'':'お名前を入力してください。';em.textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)?'':'メールアドレスを正しく入力してください。';
+if(!n){document.getElementById('f-name').focus();return}if(em.textContent){document.getElementById('f-mail').focus();return}
+const date=document.getElementById('f-date').value;
+document.getElementById('done-text').textContent=mode==='trial'?`${n} 様、${date?date.replaceAll('-','/')+'・':''}${document.getElementById('f-time').value.split('（')[0]}の無料体験のご予約を承りました。確認のメールをお送りします。`:`${n} 様、お問い合わせを承りました。2営業日以内にご返信します。`;
+f.style.display='none';document.getElementById('done').classList.add('show');});
+}
+</script>
+</body>
+</html>
