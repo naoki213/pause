@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>カフェ｜pause</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.nut{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.nut span{font-size:12px;padding:2px 10px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.drinks{list-style:none;padding:0;margin:20px 0 0}
+.drinks li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.drinks em{font-style:normal;font-weight:500;white-space:nowrap}
+.drinks small{grid-column:1/-1;color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<header id="hd"></header>
+<section class="ph">
+  <div class="wrap">
+    <div><span class="en">CAFE</span><h1>カフェ</h1><p>トレーニング後のからだに、うれしいごはんを。カフェのみのご利用も歓迎です。</p></div>
+    <img src="https://images.unsplash.com/photo-1764607358438-a8ac816f59fa?w=1100&q=70&auto=format&fit=crop" alt="グラノーラとベリー、スムージーの朝食">
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>フードメニュー</h2>
+    <p class="lead">管理栄養士が監修した、たんぱく質と野菜をしっかりとれるメニューです。価格はすべて税込です。</p>
+    <div class="g3" style="margin-top:26px">
+      <article class="card"><img src="https://images.unsplash.com/photo-1667499823726-f2c6fc321b66?w=700&q=70&auto=format&fit=crop" alt="野菜と豆のボウル" loading="lazy"><div class="bd"><h3>彩り野菜のパワーボウル</h3><p>さつまいも、豆、トマトにアボカドソース。食べごたえのある一皿です。</p><div class="nut"><span>たんぱく質 24g</span><span>520kcal</span></div><div class="price"><b>1,320円</b><span>税込</span></div></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1666819691822-29a09f0992e5?w=700&q=70&auto=format&fit=crop" alt="ご飯と野菜のボウル" loading="lazy"><div class="bd"><h3>鶏むね肉の雑穀ごはんボウル</h3><p>しっとり仕上げた鶏むね肉と、季節の野菜をたっぷりと。</p><div class="nut"><span>たんぱく質 32g</span><span>580kcal</span></div><div class="price"><b>1,430円</b><span>税込</span></div></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1760533535904-9fe667530c3b?w=700&q=70&auto=format&fit=crop" alt="フルーツをのせたグラノーラボウル" loading="lazy"><div class="bd"><h3>フルーツグラノーラボウル</h3><p>ギリシャヨーグルトに、自家製グラノーラと季節のフルーツ。</p><div class="nut"><span>たんぱく質 15g</span><span>380kcal</span></div><div class="price"><b>990円</b><span>税込</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <h2>ドリンク</h2>
+      <ul class="drinks">
+        <li><b>ベリープロテインスムージー</b><em>780円</em><small>トレーニング後におすすめ。たんぱく質20g</small></li>
+        <li><b>グリーンスムージー</b><em>680円</em><small>小松菜・バナナ・りんご</small></li>
+        <li><b>コールドプレスジュース</b><em>750円</em><small>日替わりで3種類をご用意</small></li>
+        <li><b>ハーブティー</b><em>550円</em></li>
+        <li><b>カフェラテ（オーツミルク変更可）</b><em>600円</em></li>
+      </ul>
+      <p class="note">※メニュー・価格・栄養成分はサンプルです。公開後は管理画面からメニューを変更できます。</p>
+    </div>
+    <div style="display:grid;gap:16px">
+      <img class="pic" src="https://images.unsplash.com/photo-1757597738356-11d378869593?w=900&q=70&auto=format&fit=crop" alt="ミントをのせたベリースムージー" loading="lazy">
+      <img class="pic" src="https://images.unsplash.com/photo-1603569283847-aa295f0d016a?w=900&q=70&auto=format&fit=crop" alt="色とりどりのフレッシュジュースと果物" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>カフェのご案内</h2>
+    <dl class="info"><dt>営業時間</dt><dd>10:00 – 19:00（L.O. 18:30）</dd><dt>席数</dt><dd>テーブル16席</dd><dt>テイクアウト</dt><dd>すべてのメニューで可能です</dd><dt>ご利用</dt><dd>会員さま以外もご利用いただけます（女性・お子さま連れの方）</dd></dl>
+  </div>
+</section>
+<footer id="ft"></footer>
+<script src="common.js"></script>
+</body>
+</html>
