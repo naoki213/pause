@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>トレーニング・料金｜pause</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.goals{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.goals button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.goals button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.gbox{margin-top:18px;background:var(--card);border-radius:20px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:center}
+.gbox img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.gbox h3{font-size:22px}
+.gbox ul{margin:10px 0 0;padding-left:1.2em;color:var(--sub)}
+.plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:26px}
+.plan{background:var(--card);border-radius:20px;padding:26px 24px;border:1.5px solid var(--line);position:relative}
+.plan.rec{border-color:var(--acc)}
+.plan .tag{position:absolute;top:-12px;left:20px;background:var(--acc);color:#fff;font-size:12px;padding:2px 12px;border-radius:999px}
+.plan h3{font-size:20px}
+.plan .p{font-family:"Zen Kaku Gothic New";font-size:32px;margin:8px 0 0}
+.plan .p small{font-size:14px;color:var(--sub);font-family:"Noto Sans JP"}
+.plan .per{font-size:14px;color:var(--sub);margin:2px 0 12px}
+.plan ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:15px}
+.other{list-style:none;padding:0;margin:20px 0 0;max-width:720px}
+.other li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.other em{font-style:normal;font-weight:500;white-space:nowrap}
+@media(max-width:700px){.gbox{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header id="hd"></header>
+<section class="ph">
+  <div class="wrap">
+    <div><span class="en">TRAINING &amp; PRICE</span><h1>トレーニング・料金</h1><p>目的とペースに合わせて、無理なく続けられるプランを。</p></div>
+    <img src="https://images.unsplash.com/photo-1746796751590-a8c0f15d4900?w=1100&q=70&auto=format&fit=crop" alt="ヨガマットとダンベル、タオル">
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>目的から選ぶ</h2>
+    <p class="lead">気になるものを選ぶと、おすすめのトレーニング内容が表示されます。</p>
+    <div class="goals" role="group" aria-label="目的を選ぶ" id="goals"></div>
+    <div class="gbox" id="gbox" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap">
+    <span class="en">PLAN</span>
+    <h2>料金プラン</h2>
+    <p class="lead">1回50分のマンツーマン。すべて税込、入会金は無料体験当日のご入会で0円になります。</p>
+    <div class="plans">
+      <div class="plan"><h3>ライト</h3><p class="p">19,800<small>円／月</small></p><p class="per">月4回（1回あたり4,950円）</p><ul><li>週1回のペースで続けたい方に</li><li>カフェドリンク1杯付き</li></ul></div>
+      <div class="plan rec"><span class="tag">いちばん人気</span><h3>スタンダード</h3><p class="p">35,200<small>円／月</small></p><p class="per">月8回（1回あたり4,400円）</p><ul><li>しっかり変化を感じたい方に</li><li>食事アドバイス付き</li><li>カフェドリンク毎回付き</li></ul></div>
+      <div class="plan"><h3>回数券</h3><p class="p">49,500<small>円</small></p><p class="per">10回（有効期限3か月）</p><ul><li>お仕事の予定が不規則な方に</li><li>好きなタイミングで予約できます</li></ul></div>
+    </div>
+    <h3 style="margin-top:44px;font-size:20px">その他の料金</h3>
+    <ul class="other">
+      <li><span>入会金</span><em>11,000円（体験当日のご入会で0円）</em></li>
+      <li><span>無料体験（カウンセリング＋体験トレーニング）</span><em>0円</em></li>
+      <li><span>ウェア・シューズ・タオルのレンタル</span><em>無料</em></li>
+    </ul>
+    <p class="note">※料金・プランはサンプルです。公開後は管理画面から料金を変更できます。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap"><div class="cta"><div><h2>あなたに合うプランを一緒に考えます。</h2><p>無料体験のカウンセリングでご相談ください。</p></div><a class="btn" href="contact.html" style="background:#fff;color:var(--ink)">無料体験を予約する</a></div></div>
+</section>
+<footer id="ft"></footer>
+<script src="common.js"></script>
+<script>
+{
+const G=[
+ {k:"ダイエット",img:"1591291621164-2c6367723315",t:"引き締まったからだづくり",d:["筋トレと有酸素運動を組み合わせたメニュー","カフェと連動した食事アドバイス","月1回の体組成チェック"]},
+ {k:"姿勢・肩こり改善",img:"1552196527-bffef41ef674",t:"きれいな姿勢を取り戻す",d:["ストレッチと体幹トレーニング中心","デスクワークで固まった肩まわりをほぐす","おうちでできるセルフケアもお伝えします"]},
+ {k:"体力づくり",img:"1758448756350-3d0eec02ba37",t:"疲れにくいからだへ",d:["無理のない負荷から少しずつステップアップ","階段や通勤がラクになる下半身のトレーニング","運動がひさしぶりの方にもおすすめ"]},
+ {k:"産後のからだづくり",img:"1754839004013-0276d56bc0e7",t:"産後のからだをやさしく整える",d:["骨盤まわりと体幹をゆっくり整える","体調に合わせて毎回メニューを調整","※医師の許可を得てからのご利用をお願いしています"]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cur=0;const goals=document.getElementById('goals'),box=document.getElementById('gbox');
+const r=()=>{goals.innerHTML=G.map((g,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${esc(g.k)}</button>`).join('');const g=G[cur];
+box.innerHTML=`<img src="https://images.unsplash.com/photo-${g.img}?w=700&q=70&auto=format&fit=crop" alt=""><div><span class="chip">${esc(g.k)}</span><h3 style="margin-top:8px">${esc(g.t)}</h3><ul>${g.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;};
+goals.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;r();});
+r();
+}
+</script>
+</body>
+</html>
